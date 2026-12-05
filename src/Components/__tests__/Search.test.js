@@ -2,7 +2,7 @@ import "@testing-library/jest-dom"
 import { fireEvent, getByTestId, render, waitFor } from "@testing-library/react"
 import { Provider } from "react-redux"
 import Body from "../Body"
-import {StaticRouter} from "react-router-dom/server"
+import {StaticRouter} from "react-router-dom"
 import store from "../../util/store"
 import { RESTAURANT_DATA } from "../../mocks/restaurantData"
 
