@@ -2,7 +2,7 @@ import { render } from "@testing-library/react"
 import Header from "../Header"
 import { Provider } from "react-redux";
 import store from "../../util/store";
-import { StaticRouter } from "react-router-dom/server"
+import { StaticRouter } from "react-router-dom"
 
 test("Logo should load on rendering Header", () => {
     const header = render(
